@@ -1,0 +1,14 @@
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week3/WeekTwo/obj/Debug/net9.0/WeekTwo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week3/WeekTwo/obj/Debug/net9.0/WeekTwo.AssemblyInfoInputs.cache
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week3/WeekTwo/obj/Debug/net9.0/WeekTwo.AssemblyInfo.cs
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week3/WeekTwo/obj/Debug/net9.0/WeekTwo.csproj.CoreCompileInputs.cache
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week3/WeekTwo/bin/Debug/net9.0/WeekTwo
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week3/WeekTwo/bin/Debug/net9.0/WeekTwo.deps.json
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week3/WeekTwo/bin/Debug/net9.0/WeekTwo.runtimeconfig.json
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week3/WeekTwo/bin/Debug/net9.0/WeekTwo.dll
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week3/WeekTwo/bin/Debug/net9.0/WeekTwo.pdb
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week3/WeekTwo/obj/Debug/net9.0/WeekTwo.dll
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week3/WeekTwo/obj/Debug/net9.0/refint/WeekTwo.dll
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week3/WeekTwo/obj/Debug/net9.0/WeekTwo.pdb
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week3/WeekTwo/obj/Debug/net9.0/WeekTwo.genruntimeconfig.cache
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week3/WeekTwo/obj/Debug/net9.0/ref/WeekTwo.dll
